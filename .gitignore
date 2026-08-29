@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-1/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Task 8 - raw dataset & training outputs
+Task_8_Traffic_Sign_Recognition/TrainIJCNN2013/
+Task_8_Traffic_Sign_Recognition/notebooks/runs/
+Task_8_Traffic_Sign_Recognition/notebooks/yolov8n.pt
+Task_8_Traffic_Sign_Recognition/TestIJCNN2013/
+Task_8_Traffic_Sign_Recognition/TestIJCNN2013_JPG/
+Task_8_Traffic_Sign_Recognition/yolo_dataset/
+
+# Large data from other tasks
+Task-1-Music-Genre-Classification/Data/
+Task 1 Student Score Prediction/data/
+
+# Temporary / OS
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

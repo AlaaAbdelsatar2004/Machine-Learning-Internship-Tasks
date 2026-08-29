@@ -1,0 +1,31 @@
+Traffic Sign Recognition - YOLOv8n
+=================================
+
+Dataset:
+- Training images: 573
+- Validation images: 120
+- Test images: 300
+- Number of classes: 43
+
+Model:
+- YOLOv8n
+- Image size: 640x640
+- Epochs: 30
+- Batch size: 8
+- Device: CPU
+- CPU: Intel Core i5-6300U
+
+Validation Performance:
+- Precision: 0.656
+- Recall: 0.405
+- mAP@0.5: 0.483
+- mAP@0.5:0.95: 0.399
+
+Test Inference Performance:
+- Number of test images: 300
+- Total inference time: 100.14 seconds
+- Average inference time/image: 0.3338 seconds
+- FPS: 3.00
+
+Best model:
+notebooks/runs/detect/train-19/weights/best.pt
